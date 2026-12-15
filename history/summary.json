@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/huanmeng-vm.python-wrasse.ts.net.ico",
     "slug": "ubuntu-vm",
     "status": "down",
-    "uptime": "25.48%",
+    "uptime": "25.17%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "27.37%",
-    "uptimeMonth": "22.45%",
-    "uptimeYear": "25.48%",
+    "uptimeMonth": "20.70%",
+    "uptimeYear": "25.17%",
     "time": 2776,
     "timeDay": 0,
     "timeWeek": 1299,
@@ -103,7 +103,8 @@
       "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1200,
-      "2026-12-14": 815,
+      "2026-12-15": 1156,
+      "2026-12-14": 1440,
       "2026-12-13": 846
     }
   }
